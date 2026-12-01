@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Factorial Example</title>
+</head>
+<body>
+
+    <h2>Factorial of N Numbers</h2>
+
+    <script>
+        let numbers = [1,2,3,4,5];
+
+        let fact = numbers.reduce((acc, a) => acc * a, 1);
+
+        document.write("Array: " + numbers + "<br>");
+        document.write("Factorial: " + fact);
+    </script>
+
+</body>
+</html>
